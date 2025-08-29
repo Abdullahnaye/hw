@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+  --font-family: "Montserrat", sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6,span,ul,li{
+    list-style: none;
+}
+body{
+    font-family: var(--font-family);
+}
+.lh-0{
+    line-height: 0;
+}
+.btn{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 24px;
+color: #000;
+padding: 10px 15px;
+background: #fff;
+border-radius: 5px
+}
+.btn.btn-primary{
+    border: none;
+    transition: 0.40s;
+
+
+}
+.btn.btn-primary:hover{
+    background:#eca32fdc;
+}
+
+/* ---- header starts here--- */
+.navbar{
+    box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.25);
+background: #fff;
+margin-bottom:  50px;
+}
+.navbar ul li a{
+font-weight: 400;
+font-size: 20px;
+color: #000;
+margin-left: 35px;
+transition: 0.35s;
+}
+.navbar ul li a.active{
+        color: #eca52f;
+
+}
+
+
+.navbar ul li a:hover{
+    color: #eca52f;
+}
+.navbar .nav-icon{
+    padding-right: 40px;
+}
+.navbar .nav-icon span a{
+    color: #000;
+}
+.navbar .nav-icon span{
+padding: 7px 5px 4px 5px;
+background-color: #f9940a;
+border-radius: 40%;
+
+}
+.navbar .nav-icon span.accounticon{
+    margin-right: 11px;
+    
+width: 100px;
+height: 100px;
+}
+/* ---- header ends here--- */
+
+/* ---- banner starts here--- */
+#banner .container{
+    background-image: url(../imges/banner\ background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 50px;
+    height: 607px;
+    transition: 0.45s;
+}
+#banner .container:hover{
+        background-image: url(../imges/hover\ background.png);
+            background-size: cover;
+
+
+}
+#banner h2{
+font-weight: 600;
+font-size: 48px;
+text-align: center;
+color: #e8e8e8;
+padding: 171px 200px 16px 200px;
+}
+#banner p{
+font-weight: 400;
+font-size: 24px;
+text-align: center;
+color: #b1b1b1;
+padding: 0 230px 24px 230px;
+
+}
+#banner .btn{
+    margin: 0 450px;
+}
+/* ---- banner ends here--- */
+/* ----COLLECTION STARTS HERE---- */
+#collection{
+    padding-bottom: 114px;
+  
+}
+#collection h4{
+font-weight: 500;
+font-size: 28px;
+color: #000;
+margin-bottom: 50px;
+text-align: center;
+}
+#collection .collectioncard p{
+font-weight: 500;
+font-size: 24px;
+color: #000;
+margin-top: 15px ;
+padding-right: 100px;
+margin-left: 100px;
+
+}
+.collectioncard img{
+    padding-top: 5px;
+}
+.collectioncard p{
+    text-align: center;
+}
+
+.collectioncard{
+    text-align: center;
+
+}
+/* ----COLLECTION ENDS HERE---- */
+
+/* ---- products starts here---- */
+.sellparts{
+    box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.25);
+background: #fff;
+margin-bottom: 50px;
+}
+
+.sellparts .productscnt p{
+font-weight: 500;
+font-size: 18px;
+color: #000;
+margin-top: 23px;
+text-align: center;
+}
+.productscnt .full-starr{
+     text-align: center;
+     margin: 8px 0;
+}
+.productscnt .full-star{
+    color: #eca52f;
+}
+.sellparts{
+    transition: 0.45s;
+}
+.sellparts:hover{
+    z-index:2;
+    background-color: #b1b1b1a8;
+}
+.sellparts .productscnt h4{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+color: #000;
+text-align: center;
+margin-bottom: 8px;
+
+}
+
+.sellparts .productscnt .btn{
+background: #f9940a;
+color: #fff;
+padding: 8px 54px;
+transition: 0.45s;
+margin-top: 5px;
+margin-bottom: 23px;
+}
+.sellparts .productscnt .btn:hover{
+    background: #b1b1b1;
+    color: #000;
+    
+}
+
+
+/* ---- products ends here---- */
+/* ---- contacys starts here -- */
+#contacts{
+    padding-bottom: 50px;
+}
+#contacts .container{
+    background-image: url(../imges/backgroundimg.png);
+    height: 394px;
+}
+#contacts .container h2{
+font-weight: 600;
+font-size: 36px;
+color: #fff;
+padding: 118px 563px 21px 81px;
+}
+#contacts .container .btn{
+    margin-left:81px ;
+}
+
+/* ---- contacys ends here -- */

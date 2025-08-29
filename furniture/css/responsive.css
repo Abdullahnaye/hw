@@ -1,0 +1,47 @@
+@media(max-width:  576px){
+    #banner .container{
+            background-position: center ;
+
+
+    }
+    #banner h2 {
+   
+    font-size: 25px;
+   padding: 150px 0 10px 10px;
+}
+#banner p {
+    font-weight: 400;
+    font-size: 20px;
+    
+    padding: 10px 0px 10px 10px;
+}
+#banner .btn {
+    margin: 0  64px ;
+    text-align: center;
+}
+#sellpart{
+    margin-top: -50px;
+}
+#collection .collectioncard p{
+    margin-left: 100px;
+}
+.collectioncard{
+   
+    background-color:whitesmoke;
+}
+.sellparts .productscnt .btn {
+    font-size: 20px;
+   padding: 5px 11px;
+}
+#contacts .container{
+    background-position: right center;
+    background-size: cover;
+}
+
+#contacts .container h2 {
+    font-weight: 600;
+    font-size: 30px;
+    color: #fff;
+    padding: 100px 0 50px 20px;
+}
+}
